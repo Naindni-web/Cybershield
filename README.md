@@ -50,7 +50,7 @@ pip install flask flask-cors
 ### 4. Start the backend
 
 ```bash
-python app.py
+python backend/app.py
 ```
 
 The backend will run locally at:
@@ -81,7 +81,7 @@ CyberShield performs heuristic URL analysis. Its results are indicators, not a g
 ## 👥 Team
 
 **Project:** CyberShield  
-**Team Size:** 4 Members  
+**Team Size:** 2 Members  
 **Team Members:** Add all four team members' names here.
 
 ---
