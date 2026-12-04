@@ -1,0 +1,451 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CyberShield | Advanced URL Security</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">⬡</span>
+            Cyber<span>Shield</span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#scanner">Scanner</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+        </div>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+
+    </nav>
+
+
+    <main id="home">
+
+        <!-- HERO SECTION -->
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <div class="tag">
+                    <span class="tag-dot"></span>
+                    NEXT-GEN URL SECURITY PLATFORM
+                </div>
+
+                <h1>
+                    Don't Trust.
+                    <br>
+                    <span>Verify Everything.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Your first line of defense against suspicious URLs.
+                    Analyze website patterns, identify potential phishing
+                    indicators and make smarter security decisions.
+                </p>
+
+                <div class="hero-actions">
+                    <a href="#scanner" class="primary-btn">
+                        Start Security Scan <span>→</span>
+                    </a>
+
+                    <a href="#features" class="secondary-btn">
+                        Explore Features
+                    </a>
+                </div>
+
+                <div class="hero-highlights">
+                    <div>
+                        <span class="highlight-icon">✦</span>
+                        12 Security Checks
+                    </div>
+
+                    <div>
+                        <span class="highlight-icon">◈</span>
+                        Explainable Analysis
+                    </div>
+
+                    <div>
+                        <span class="highlight-icon">⌁</span>
+                        Instant Assessment
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- DECORATIVE SHIELD -->
+
+            <div class="hero-visual">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="shield-glow">
+
+                    <div class="shield-core">
+                        <div class="shield-symbol">⬡</div>
+                        <div class="shield-check">✓</div>
+                    </div>
+
+                </div>
+
+                <div class="floating-card card-top">
+                    <span class="mini-dot"></span>
+                    SECURITY ENGINE
+                    <strong>ACTIVE</strong>
+                </div>
+
+                <div class="floating-card card-bottom">
+                    <span>✦</span>
+                    Intelligent URL Analysis
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCANNER SECTION -->
+
+        <section class="scanner-section" id="scanner">
+
+            <div class="section-heading">
+
+                <div class="tag">
+                    <span class="tag-dot"></span>
+                    SECURITY ANALYSIS
+                </div>
+
+                <h2>
+                    Scan Before You <span>Click.</span>
+                </h2>
+
+                <p>
+                    Enter a website URL and let CyberShield analyze
+                    its security indicators.
+                </p>
+
+            </div>
+
+
+            <div class="scanner-box">
+
+                <div class="scanner-header">
+
+                    <div class="scanner-title">
+                        <div class="scanner-icon">⌕</div>
+
+                        <div>
+                            <h3>URL Threat Scanner</h3>
+                            <p>Advanced heuristic security engine</p>
+                        </div>
+                    </div>
+
+                    <div class="scanner-badge">
+                        <span class="status-dot"></span>
+                        READY TO SCAN
+                    </div>
+
+                </div>
+
+
+                <label for="urlInput">ENTER WEBSITE ADDRESS</label>
+
+                <div class="input-group">
+
+                    <span class="input-icon">🔗</span>
+
+                    <input
+                        type="text"
+                        id="urlInput"
+                        placeholder="https://example.com"
+                        autocomplete="url"
+                        spellcheck="false"
+                    >
+
+                    <button id="scanButton">
+                        Scan URL <span>→</span>
+                    </button>
+
+                </div>
+
+                <div class="scanner-footer">
+
+                    <span>🔒 Your scan is analyzed using URL-based indicators.</span>
+
+                    <span>12 CHECKS AVAILABLE</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- KEEP EXISTING RESULT ID -->
+
+            <div id="result" class="result hidden" aria-live="polite"></div>
+
+        </section>
+
+
+        <!-- FEATURES SECTION -->
+
+        <section class="features-section" id="features">
+
+            <div class="section-heading">
+
+                <div class="tag">
+                    BUILT FOR DIGITAL SAFETY
+                </div>
+
+                <h2>
+                    Security That <span>Thinks Ahead.</span>
+                </h2>
+
+                <p>
+                    Multiple analysis layers help identify suspicious
+                    patterns before you interact with a website.
+                </p>
+
+            </div>
+
+
+            <div class="feature-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">⌕</div>
+
+                    <div class="feature-number">01 / ANALYSIS</div>
+
+                    <h3>Smart URL Analysis</h3>
+
+                    <p>
+                        Examine website addresses, hostname patterns,
+                        URL paths and other security indicators.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">⬡</div>
+
+                    <div class="feature-number">02 / DETECTION</div>
+
+                    <h3>Threat Detection</h3>
+
+                    <p>
+                        Identify potential lookalike domains,
+                        suspicious keywords and redirect parameters.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">◉</div>
+
+                    <div class="feature-number">03 / INTELLIGENCE</div>
+
+                    <h3>Explainable Risk Score</h3>
+
+                    <p>
+                        Understand why a URL receives a particular
+                        risk score through individual indicators.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">◷</div>
+
+                    <div class="feature-number">04 / HISTORY</div>
+
+                    <h3>Scan History</h3>
+
+                    <p>
+                        Review previous scans and revisit
+                        their security assessment.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">⇩</div>
+
+                    <div class="feature-number">05 / REPORTING</div>
+
+                    <h3>Security Reports</h3>
+
+                    <p>
+                        Download detailed scan reports
+                        containing risk indicators and explanations.
+                    </p>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">⚡</div>
+
+                    <div class="feature-number">06 / PERFORMANCE</div>
+
+                    <h3>Instant Assessment</h3>
+
+                    <p>
+                        Receive a preliminary URL assessment
+                        through a lightweight analysis engine.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- HOW IT WORKS -->
+
+        <section class="how-section">
+
+            <div class="section-heading">
+
+                <div class="tag">SIMPLE. SMART. SECURE.</div>
+
+                <h2>
+                    How CyberShield <span>Works.</span>
+                </h2>
+
+            </div>
+
+
+            <div class="steps-grid">
+
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3>Enter URL</h3>
+                    <p>Paste the website address you want to analyze.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3>Analyze</h3>
+                    <p>Our engine checks URL patterns and risk indicators.</p>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3>Get Insights</h3>
+                    <p>Review the risk score, warnings and explanations.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="about-section" id="about">
+
+            <div class="about-content">
+
+                <div class="tag">OUR MISSION</div>
+
+                <h2>
+                    A Smarter Way to Navigate the
+                    <span>Digital World.</span>
+                </h2>
+
+                <p>
+                    CyberShield is a URL security analysis project
+                    designed to help users recognize potentially
+                    suspicious website patterns through transparent,
+                    explainable security checks.
+                </p>
+
+            </div>
+
+            <div class="about-symbol">⬡</div>
+
+        </section>
+
+
+        <!-- DISCLAIMER -->
+
+        <section class="disclaimer-section">
+
+            <span>ⓘ</span>
+
+            <p>
+                CyberShield provides heuristic URL assessments.
+                Results are preliminary indicators and do not guarantee
+                that a website is safe or malicious.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            ⬡ Cyber<span>Shield</span>
+        </a>
+
+        <p>
+            Building a safer digital world, one scan at a time.
+        </p>
+
+        <div class="footer-bottom">
+            © 2026 CyberShield. All rights reserved.
+        </div>
+
+    </footer>
+
+
+    <!-- KEEP EXISTING SCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
